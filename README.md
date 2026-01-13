@@ -4,6 +4,7 @@ this is a small but powerful backend for a vat calculator. i built this to make 
 ## what this project actually does
 the main thing this does is let you send a list of items with their prices and vat rates and it calculates the totals for you. you can also save these as transactions in a database. 
 
+
 here is the breakdown of the features:
 - calculating vat: anyone can do this. you dont need to be logged in.
 - creating transactions: also public. anybody can generate a transaction.
